@@ -42,6 +42,10 @@
         "github-actions"
       ],
       "groupName": "ci dependencies"
+    },
+    {
+      "groupName": "Storybook",
+      "matchPackageNames": ["/storybook/"]
     }
   ]
 }
