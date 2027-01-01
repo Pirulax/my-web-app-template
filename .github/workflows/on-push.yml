@@ -24,7 +24,7 @@ jobs:
         project: [web]
     steps:
       - name: Checkout
-        uses: actions/checkout@v6
+        uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6.1.0
 
       - name: Calculate and update semantic version
         uses: ./.github/actions/semver
@@ -42,7 +42,7 @@ jobs:
         project: [web]
     steps:
       - name: Checkout
-        uses: actions/checkout@v6
+        uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6.1.0
 
       - name: Run typecheck
         uses: ./.github/actions/typecheck
@@ -54,10 +54,10 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - name: Checkout
-        uses: actions/checkout@v6
+        uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6.1.0
 
       - name: Trigger Komodo deploy webhook
-        uses: distributhor/workflow-webhook@v3
+        uses: distributhor/workflow-webhook@2381f0e9c7b6bf061fb1405bd0804b8706116369 # v3.0.8
         with:
           webhook_url: ${{ vars.DEPLOY_WEBHOOK_URL }}
           webhook_secret: ${{ secrets.DEPLOY_WEBHOOK_SECRET }}
